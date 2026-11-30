@@ -2,9 +2,16 @@
 ---
 @import "{{ site.theme }}";
 
-header img {
-  border-radius: 50%;
-  width: 180px;
-  height: 180px;
-  object-fit: cover;
+body {
+  background:
+    url("{{ '/assets/pattern_waves-13_1_3_0-0_125_2__hsla(187, 100%, 42%, 1.00)_hsla(206, 30%, 96%, 1.00).png' | relative_url }}") left center / auto 100% no-repeat fixed,
+    url("{{ '/assets/pattern_waves-13_1_3_0-0_125_2__hsla(187, 100%, 42%, 1.00)_hsla(206, 30%, 96%, 1.00).png' | relative_url }}") right center / auto 100% no-repeat fixed,
+    #ffffff;
+}
+
+/* Side art only on wide screens, so it never overlaps the text */
+@media (max-width: 1200px) {
+  body {
+    background: #ffffff;
+  }
 }
