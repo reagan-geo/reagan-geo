@@ -9,5 +9,5 @@ Here are some of my favorite works:
 
 | Year | Project | Description |
 |------|----------|--------------|
-| 2026 | Water Toxicity in Flint, Michigan| Analysis of high-risk geographic areas |
+| 2026 | [Water Toxicity in Flint, Michigan]({{ '/assets/Mastery3_ReaganH_GISFund_github.pdf' | relative_url }}) | Analysis of high-risk geographic areas |
 | 2023 | Cities in Motion | An interactive Leaflet map series |
