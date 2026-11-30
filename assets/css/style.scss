@@ -3,15 +3,36 @@
 @import "{{ site.theme }}";
 
 body {
-  background:
-    url("{{ '/assets/pattern_waves-13_1_3_0-0_125_2__hsla(187, 100%, 42%, 1.00)_hsla(206, 30%, 96%, 1.00).png' | relative_url }}") left center / auto 100% no-repeat fixed,
-    url("{{ '/assets/pattern_waves-13_1_3_0-0_125_2__hsla(187, 100%, 42%, 1.00)_hsla(206, 30%, 96%, 1.00).png' | relative_url }}") right center / auto 100% no-repeat fixed,
-    #ffffff;
+  background: #ffffff;
 }
 
-/* Side art only on wide screens, so it never overlaps the text */
-@media (max-width: 1200px) {
-  body {
-    background: #ffffff;
+/* Side borders: each fills exactly the space beside the 860px content column */
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: calc((100vw - 860px) / 2);
+  background-size: cover;      /* fills the strip and crops the overflow */
+  background-position: center;
+  z-index: -1;
+}
+
+body::before {
+  left: 0;
+  background-image: url("{{ '/assets/pattern_waves-13_1_3_0-0_125_2__hsla(187, 100%, 42%, 1.00)_hsla(206, 30%, 96%, 1.00).png' | relative_url }}");
+}
+
+body::after {
+  right: 0;
+  background-image: url("{{ '/assets/pattern_waves-13_1_3_0-0_125_2__hsla(187, 100%, 42%, 1.00)_hsla(206, 30%, 96%, 1.00).png' | relative_url }}");
+}
+
+/* Hide the borders when there's no room for them */
+@media (max-width: 1000px) {
+  body::before,
+  body::after {
+    display: none;
   }
 }
