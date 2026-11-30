@@ -3,9 +3,9 @@ title: Home
 nav_order: 1
 ---
 
-# 👋 Welcome
+# Welcome!
 
-Hi! I’m Reagan, a graduate student at Temple University studying geospatial data science.
+I’m Reagan, a graduate student at Temple University studying geospatial data science.
 
 I use this space to publish projects from my academic studies and professional interests.
 
